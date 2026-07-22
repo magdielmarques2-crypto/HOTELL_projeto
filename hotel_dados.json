@@ -1,0 +1,255 @@
+{
+    "quartos": {
+        "1": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "2": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "3": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "4": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "5": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "6": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "7": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "8": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "9": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "10": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "11": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "12": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "13": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "14": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "15": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "16": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "17": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "18": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "19": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "20": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "21": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "22": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "23": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "24": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "25": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "26": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "27": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "28": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "29": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        },
+        "30": {
+            "status": "LIVRE",
+            "hospede": null,
+            "reservado_por": null,
+            "cpf": null,
+            "celular": null,
+            "endereco": null
+        }
+    },
+    "historico": [
+        {
+            "quarto": 1,
+            "status_final": "OCUPADO",
+            "hospede": "lula",
+            "reservado_por": "lula",
+            "cpf": "149843948574",
+            "celular": "447639183746",
+            "endereco": "babk"
+        }
+    ]
+}
